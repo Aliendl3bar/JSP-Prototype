@@ -1,0 +1,22 @@
+body {
+    font-family: Courier, sans-serif;
+    text-align: center;
+    color: white;
+    font-size: 32px;
+    background-color: #72597f;
+}
+
+input {
+    margin-top: 2rem;
+    padding: 1rem;
+}
+
+.weather_description {
+    color: white;
+    margin-top: 2rem;
+}
+
+button{
+    border-radius: 5%;
+    background-color: aliceblue;
+}
